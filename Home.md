@@ -1,1 +1,1 @@
-Welcome to the Active-Token-Lighting wiki!
+[[Key Reference]]: Documentation on the active effect keys and how to use them
