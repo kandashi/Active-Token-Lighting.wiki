@@ -107,3 +107,13 @@ monochromatic
 tremorsense
 lightAmplification
 ```
+
+## Module-Specific Settings
+
+Some modules add token settings that you can change with ATE.
+
+- Perfect Vision (documented as of v4.1.19)
+
+| Token Attributes | Value | Description |
+| ---- | ---- | ---- |
+| ATL.flags.perfect-vision.sight.range | # | Vision range (in light), a.k.a. sight limit of Perfect Vision |
