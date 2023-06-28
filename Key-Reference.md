@@ -11,12 +11,12 @@ The following is a list of the active effect keys that you can use to change a t
 
 | Detection Modes | Value | Description |
 | ---- | ---- | ---- |
-| ATL.detectionModes.basic.range | # | Detection Modes |
-| ATL.detectionModes.seeInvisibility.range | # | Detection Modes |
-| ATL.detectionModes.senseInvisibility.range | # | Detection Modes |
-| ATL.detectionModes.feelTremor.range | # | Detection Modes |
-| ATL.detectionModes.seeAll.range | # | Detection Modes |
-| ATL.detectionModes.senseAll.range | # | Detection Modes |
+| ATL.detectionModes.basicSight.range | # | Basic Sight |
+| ATL.detectionModes.seeInvisibility.range | # | See Invisibility |
+| ATL.detectionModes.senseInvisibility.range | # | Sense Invisibility |
+| ATL.detectionModes.feelTremor.range | # | Feel Tremor |
+| ATL.detectionModes.seeAll.range | # | See All |
+| ATL.detectionModes.senseAll.range | # | Sense All |
 
 | Token Light | Value | Description |
 | ---- | ---- | ---- |
@@ -112,8 +112,42 @@ lightAmplification
 
 Some modules add token settings that you can change with ATE.
 
-- Perfect Vision (documented as of v4.1.19)
+### Perfect Vision
+
+(documented as of v4.1.19)
 
 | Token Attributes | Value | Description |
 | ---- | ---- | ---- |
 | ATL.flags.perfect-vision.sight.range | # | Vision range (in light), a.k.a. sight limit of Perfect Vision |
+
+### Vision/Detection Modes 5e
+
+(documented as of v1.5.0)
+
+| Detection Modes | Value | Description |
+| ---- | ---- | ---- |
+| ATL.detectionModes.blindsight.range | # | Blindsight |
+| ATL.detectionModes.basicSight.range | # | Darkvision |
+| ATL.detectionModes.detectEvilAndGood.range | # | Detect Evil and Good |
+| ATL.detectionModes.detectMagic.range | # | Detect Magic |
+| ATL.detectionModes.detectPoisonAndDisease.range | # | Detect Poison and Disease |
+| ATL.detectionModes.detectThoughts.range | # | Detect Thoughts |
+| ATL.detectionModes.devilsSight.range | # | Devil's Sight |
+| ATL.detectionModes.echolocation.range | # | Echolocation |
+| ATL.detectionModes.ghostlyGaze.range | # | Ghostly Gaze |
+| ATL.detectionModes.hearing.range | # | Hearing |
+| ATL.detectionModes.lightPerception.range | # | Light Perception |
+
+#### ATL.sight.visionMode
+
+```
+blindsight
+detectEvilAndGood
+detectMagic
+detectPoisonAndDisease
+detectThoughts
+devilsSight
+echolocation
+ghostlyGaze
+truesight
+```
