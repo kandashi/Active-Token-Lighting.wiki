@@ -2,8 +2,8 @@ The following is a list of the active effect keys that you can use to change a t
 
 | Token Attributes | Value | Description |
 | ---- | ---- | ---- |
-| ATL.alpha | 0.0:1.0| Token transparency |
-| ATL.elevation | # | Token elevation |
+| ATL.alpha | 0.0:1.0| Token Opacity |
+| ATL.elevation | # | Token Elevation |
 | ATL.height | # | Token height, in grid squares, minimun .5 |
 | ATL.width | # | Token width, in grid squares, minimun .5 |
 | ATL.hidden | true/false | Hidden, removing this effect will not revert the hidden state of the token |
@@ -20,18 +20,18 @@ The following is a list of the active effect keys that you can use to change a t
 
 | Token Light | Value | Description |
 | ---- | ---- | ---- |
-| ATL.light.alpha | 0.00:1.00 | Light |
-| ATL.light.angle | 0:360 | Light |
+| ATL.light.alpha | 0.00:1.00 | Light Color Intensity |
+| ATL.light.angle | 0:360 | Light Emission Angle |
 | ATL.light.animation | {intensity: 1:10, reverse: true/false, speed: 1:10, type: "X"} | Light Animation settings, see below for Animation Types |
-| ATL.light.attenuation | 0.00:1.00 | Light |
+| ATL.light.attenuation | 0.00:1.00 | Light Attenuation |
 | ATL.light.bright | # | Bright Light distance |
-| ATL.light.color | #XXXXXX | Light |
-| ATL.light.coloration | 0:10 | Light Coloration mode, see below for different options |
-| ATL.light.contrast | -1.00:1.00 | Light |
+| ATL.light.color | #XXXXXX | Light Color |
+| ATL.light.coloration | 0:10 | Light Coloration Technique, see below for different options |
+| ATL.light.contrast | -1.00:1.00 | Light Contrast |
 | ATL.light.dim | # | Dim Light distance |
-| ATL.light.luminosity | -1.00:1.00 | Light |
-| ATL.light.saturation | -1.00:1.00 | Light |
-| ATL.light.shadows | 0.00:1.00 | Light |
+| ATL.light.luminosity | -1.00:1.00 | Light Luminosity |
+| ATL.light.saturation | -1.00:1.00 | Light Saturation |
+| ATL.light.shadows | 0.00:1.00 | Light Shadows |
 | ATL.light.darkness.max | 0:1 (Default 1)| Token Light Activation threshold, Scene Darkness level the light should turn off |
 | ATL.light.darkness.min | 0:1 (Default 0) | Token Light Activation threshold, Scene Darkness level the light should turn on |
 
