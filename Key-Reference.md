@@ -151,3 +151,17 @@ echolocation
 ghostlyGaze
 truesight
 ```
+
+### Token Auras
+
+(documented as of v2.4)
+
+| Token Attributes | Value | Description |
+| ---- | ---- | ---- |
+| ATL.flags.token-auras.aura1.permission | "all", "limited", "observer", "owner", "gm" | Show To |
+| ATL.flags.token-auras.aura1.colour | hex color code (e.g. "#00FF00") | Colour |
+| ATL.flags.token-auras.aura1.opacity | 0.0:1.0 | Opacity |
+| ATL.flags.token-auras.aura1.distance | # | Distance (grid units) |
+| ATL.flags.token-auras.aura1.square | true/false | Square |
+
+Can add the second aura by changing `aura1` to `aura2` in the key.
