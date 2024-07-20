@@ -4,7 +4,7 @@ The following is a list of the active effect keys that you can use to change a t
 
 # Legend
 
-When changing token properties with active effects, the Effect Values for each key can be a different type of value. Some take specific values that will be listed or the list of choices will reference a footnote. Others are more generic and will use the following:
+When changing token properties with active effects, the Effect Values for each key can be a different type of value. Some take specific values that will be documented right below the table. Others are more generic and will use the following:
 
 * `[number]` - A number
 * `[positive]` - A positive number
@@ -240,56 +240,79 @@ Detection modes are saved in the token as an array of objects. Normally, active 
 
 Some modules add token settings that you can change with ATE.
 
-## Perfect Vision
+## Vision 5e
 
-(documented as of v4.1.19)
+[Vision 5e](https://foundryvtt.com/packages/vision-5e) as of version 2.3.2
 
-| Token Attributes | Value | Description |
-| ---- | ---- | ---- |
-| ATL.flags.perfect-vision.sight.range | # | Vision range (in light), a.k.a. sight limit of Perfect Vision |
+The Detection Modes this module adds are documented in its [readme](https://github.com/dev7355608/vision-5e/blob/main/README.md#active-effects), specifically the ones that start with `ATL.detectionModes`.
 
-## Vision/Detection Modes 5e
+It also changes the Vision Modes you can use with `ATL.sight.visionMode`, but you shouldn't use that key with this module since the module links changes to the Senses on the character sheet with the token settings.
 
-(documented as of v1.5.0)
+## Token Aura Ring
 
-| Detection Modes | Value | Description |
-| ---- | ---- | ---- |
-| ATL.detectionModes.blindsight.range | # | Blindsight |
-| ATL.detectionModes.basicSight.range | # | Darkvision |
-| ATL.detectionModes.detectEvilAndGood.range | # | Detect Evil and Good |
-| ATL.detectionModes.detectMagic.range | # | Detect Magic |
-| ATL.detectionModes.detectPoisonAndDisease.range | # | Detect Poison and Disease |
-| ATL.detectionModes.detectThoughts.range | # | Detect Thoughts |
-| ATL.detectionModes.devilsSight.range | # | Devil's Sight |
-| ATL.detectionModes.echolocation.range | # | Echolocation |
-| ATL.detectionModes.ghostlyGaze.range | # | Ghostly Gaze |
-| ATL.detectionModes.hearing.range | # | Hearing |
-| ATL.detectionModes.lightPerception.range | # | Light Perception |
+[Token Aura Ring](https://foundryvtt.com/packages/token-aura-ring) as of version 1.3.0
 
-### ATL.sight.visionMode
+| Attribute Key                                 | Effect Value    | Description         |
+| --------------------------------------------- | --------------- | ------------------- |
+| `ATL.flags.token-aura-ring.[name].radius`     | `[0, Infinity]` | Radius              |
+| `ATL.flags.token-aura-ring.[name].colour`     | `[color]`       | Colour              |
+| `ATL.flags.token-aura-ring.[name].opacity`    | `[0, 1]`        | Opacity             |
+| `ATL.flags.token-aura-ring.[name].weight`     | `[1, 16]`       | Weight (px)         |
+| `ATL.flags.token-aura-ring.[name].visibility` | `[string]`      | Visibility          |
+| `ATL.flags.token-aura-ring.[name].direction`  | `[-180, 180]`   | Direction (degrees) |
+| `ATL.flags.token-aura-ring.[name].angle`      | `[0, 360]`      | Angle (degrees)     |
 
-```
-blindsight
-detectEvilAndGood
-detectMagic
-detectPoisonAndDisease
-detectThoughts
-devilsSight
-echolocation
-ghostlyGaze
-truesight
-```
+> <details>
+> <summary>Visibility</summary>
+>
+> | Visibility     | Value        |
+> | -------------- | ------------ |
+> | None           | `NONE`       |
+> | Player         | `PLAYER`     |
+> | Trusted Player | `TRUSTED`    |
+> | Assistant GM   | `ASSISTANT`  |
+> | Game Master    | `GAMEMASTER` |
+>
+> Source: `CONST.USER_ROLE_NAMES`
+> </details>
+
+> [!NOTE]
+> The `[name]` in the Attribute Key is a name you give for the aura and should be used in all keys for that aura. It's similar to what ATE does with `ATL.detectionModes`.
 
 ## Token Auras
 
-(documented as of v2.4)
+[Token Auras](https://foundryvtt.com/packages/token-auras) as of version 2.4
 
-| Token Attributes | Value | Description |
-| ---- | ---- | ---- |
-| ATL.flags.token-auras.aura1.permission | "all", "limited", "observer", "owner", "gm" | Show To |
-| ATL.flags.token-auras.aura1.colour | hex color code (e.g. "#00FF00") | Colour |
-| ATL.flags.token-auras.aura1.opacity | 0.0:1.0 | Opacity |
-| ATL.flags.token-auras.aura1.distance | # | Distance (grid units) |
-| ATL.flags.token-auras.aura1.square | true/false | Square |
+| Attribute Key                            | Effect Value | Description           |
+| ---------------------------------------- | ------------ | --------------------- |
+| `ATL.flags.token-auras.aura1.permission` | `[string]`   | Show To               |
+| `ATL.flags.token-auras.aura1.colour`     | `[color]`    | Colour                |
+| `ATL.flags.token-auras.aura1.opacity`    | `[0, 1]`     | Opacity               |
+| `ATL.flags.token-auras.aura1.distance`   | `[number]`   | Distance (grid units) |
+| `ATL.flags.token-auras.aura1.square`     | `[boolean]`  | Square                |
+
+> <details>
+> <summary>Permissions</summary>
+>
+> | Permission | Value      |
+> | ---------- | ---------- |
+> | All        | `all`      |
+> | Limited    | `limited`  |
+> | Observer   | `observer` |
+> | Owner      | `owner`    |
+> | GM         | `gm`       |
+>
+> </details>
 
 Can add the second aura by changing `aura1` to `aura2` in the key.
+
+## Perfect Vision
+
+> [!CAUTION]
+> This module does not work past Foundry v10.
+
+[Perfect Vision](https://foundryvtt.com/packages/perfect-vision) as of version 4.1.19
+
+| Attribute Key                          | Effect Value | Description                                                   |
+| -------------------------------------- | ------------ | ------------------------------------------------------------- |
+| `ATL.flags.perfect-vision.sight.range` | `[number]`   | Vision range (in light), a.k.a. sight limit of Perfect Vision |
