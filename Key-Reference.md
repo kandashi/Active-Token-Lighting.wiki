@@ -93,7 +93,7 @@ These are arranged how they are displayed in the token configuration, covering t
 > [!IMPORTANT]
 > Ring Effects is a special number field since it's treated like a bitmask. Use the `Add` Change Mode to change this value, to add or remove Ring Effects.
 
-## Token Vision
+## Vision
 
 ### Basic Configuration
 
@@ -153,7 +153,7 @@ Detection modes are saved in the token as an array of objects. Normally, active 
 | `ATL.sight.saturation`  | `[-1, 1]`    | Saturation        |
 | `ATL.sight.contrast`    | `[-1, 1]`    | Contrast          |
 
-## Token Light
+## Light
 
 ### Basic Configuration
 
