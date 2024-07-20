@@ -7,7 +7,6 @@ The following is a list of the active effect keys that you can use to change a t
 When changing token properties with active effects, the Effect Values for each key can be a different type of value. Some take specific values that will be documented right below the table. Others are more generic and will use the following:
 
 * `[number]` - A number
-* `[positive]` - A positive number
 * `[min, max]` - A number within a range of a minimum and maximum value
 * `[string]` - A string
 * `[file]` - A file path, e.g. `icons/svg/mystery-man.svg`
@@ -20,22 +19,22 @@ These are arranged how they are displayed in the token configuration, covering t
 
 ## Appearance
 
-| Attribute Key          | Effect Value | Description      |
-| ---------------------- | ------------ | ---------------- |
-| `ATL.texture.src`      | `[file]`     | Image Path       |
-| `ATL.width`            | `[positive]` | Width Dimension  |
-| `ATL.height`           | `[positive]` | Height Dimension |
-| `ATL.hexagonalShape`   | `[number]`   | Hexagonal Shape  |
-| `ATL.texture.fit`      | `[number]`   | Image Fit Mode   |
-| `ATL.texture.anchorX`  | `[number]`   | Anchor X         |
-| `ATL.texture.anchorY`  | `[number]`   | Anchor Y         |
-| `ATL.texture.scaleX`   | `[number]`   | Scale Ratio X    |
-| `ATL.texture.scaleY`   | `[number]`   | Scale Ratio Y    |
-| `ATL.texture.tint`     | `[color]`    | Tint Color       |
-| `ATL.alpha`            | `[0, 1]`     | Token Opacity    |
-| `ATL.texture.offsetX`  | `[number]`   | Offset X         |
-| `ATL.texture.offsetY`  | `[number]`   | Offset Y         |
-| `ATL.texture.rotation` | `[0, 360]`   | Texture Rotation |
+| Attribute Key          | Effect Value      | Description      |
+| ---------------------- | ----------------- | ---------------- |
+| `ATL.texture.src`      | `[file]`          | Image Path       |
+| `ATL.width`            | `[0.5, Infinity]` | Width Dimension  |
+| `ATL.height`           | `[0.5, Infinity]` | Height Dimension |
+| `ATL.hexagonalShape`   | `[number]`        | Hexagonal Shape  |
+| `ATL.texture.fit`      | `[number]`        | Image Fit Mode   |
+| `ATL.texture.anchorX`  | `[number]`        | Anchor X         |
+| `ATL.texture.anchorY`  | `[number]`        | Anchor Y         |
+| `ATL.texture.scaleX`   | `[number]`        | Scale Ratio X    |
+| `ATL.texture.scaleY`   | `[number]`        | Scale Ratio Y    |
+| `ATL.texture.tint`     | `[color]`         | Tint Color       |
+| `ATL.alpha`            | `[0, 1]`          | Token Opacity    |
+| `ATL.texture.offsetX`  | `[number]`        | Offset X         |
+| `ATL.texture.offsetY`  | `[number]`        | Offset Y         |
+| `ATL.texture.rotation` | `[0, 360]`        | Texture Rotation |
 
 > <details>
 > <summary>Hexagonal Shapes</summary>
