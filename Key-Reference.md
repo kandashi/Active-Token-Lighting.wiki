@@ -16,7 +16,7 @@ When changing token properties with active effects, the Effect Values for each k
 
 # Token Property Examples
 
-These are arranged how they are displayed in the token configuration, covering the three tabs most relevant Active Effects: Appearance, Vision, and Light.
+These are arranged how they are displayed in the token configuration, covering the three tabs most relevant Active Effects: [Appearance](#appearance), [Vision](#vision), and [Light](#light).
 
 ## Appearance
 
