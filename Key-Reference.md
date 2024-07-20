@@ -276,8 +276,7 @@ It also changes the Vision Modes you can use with `ATL.sight.visionMode`, but yo
 > Source: `CONST.USER_ROLE_NAMES`
 > </details>
 
-> [!NOTE]
-> The `[name]` in the Attribute Key is a name you give for the aura and should be used in all keys for that aura. It's similar to what ATE does with `ATL.detectionModes`.
+The `[name]` in the Attribute Key is a name you give for the aura and should be used in all keys for that aura. It's similar to what ATE does with `ATL.detectionModes`.
 
 ## Token Auras
 
