@@ -4,7 +4,7 @@ The following is a list of the active effect keys that you can use to change a t
 
 # Legend
 
-When changing token properties with active effects, the Effect Values for each key can be a different type of value. Some take specific values that will be documented right below the table. Others are more generic and will use the following:
+When changing token properties with active effects, the Effect Values for each key can be a different type of value. The list below describes the different types of values used, from numbers to strings. Some take specific values, marked with an `*`, that will be documented right below the table.
 
 * `[number]` - A number
 * `[min, max]` - A number within a range of a minimum and maximum value
@@ -15,7 +15,7 @@ When changing token properties with active effects, the Effect Values for each k
 
 # Token Property Examples
 
-These are arranged how they are displayed in the token configuration, covering the three tabs most relevant Active Effects: [Appearance](#appearance), [Vision](#vision), and [Light](#light).
+These are arranged how they are displayed in the token configuration, covering the three tabs most relevant to Active Effects: [Appearance](#appearance), [Vision](#vision), and [Light](#light).
 
 ## Appearance
 
@@ -24,8 +24,8 @@ These are arranged how they are displayed in the token configuration, covering t
 | `ATL.texture.src`      | `[file]`          | Image Path       |
 | `ATL.width`            | `[0.5, Infinity]` | Width Dimension  |
 | `ATL.height`           | `[0.5, Infinity]` | Height Dimension |
-| `ATL.hexagonalShape`   | `[number]`        | Hexagonal Shape  |
-| `ATL.texture.fit`      | `[number]`        | Image Fit Mode   |
+| `ATL.hexagonalShape`   | `[number]`*       | Hexagonal Shape  |
+| `ATL.texture.fit`      | `[number]`*       | Image Fit Mode   |
 | `ATL.texture.anchorX`  | `[number]`        | Anchor X         |
 | `ATL.texture.anchorY`  | `[number]`        | Anchor Y         |
 | `ATL.texture.scaleX`   | `[number]`        | Scale Ratio X    |
@@ -74,7 +74,7 @@ These are arranged how they are displayed in the token configuration, covering t
 | `ATL.ring.colors.background` | `[color]`    | Background Color         |
 | `ATL.ring.subject.texture`   | `[file]`     | Subject Texture          |
 | `ATL.ring.subject.scale`     | `[0.5, 3]`   | Subject Scale Correction |
-| `ATL.ring.effects`           | `[number]`   | Ring Effects             |
+| `ATL.ring.effects`           | `[number]`*  | Ring Effects             |
 
 > <details>
 > <summary>Ring Effects</summary>
@@ -101,7 +101,7 @@ These are arranged how they are displayed in the token configuration, covering t
 | `ATL.sight.enabled`    | `[boolean]`    | Vision Enabled |
 | `ATL.sight.range`      | `[0, Infinity]`| Vision Range   |
 | `ATL.sight.angle`      | `[0, 360]`     | Vision Angle   |
-| `ATL.sight.visionMode` | `[string]`     | Vision Mode    |
+| `ATL.sight.visionMode` | `[string]`*    | Vision Mode    |
 
 > <details>
 > <summary>Vision Modes</summary>
@@ -121,10 +121,10 @@ These are arranged how they are displayed in the token configuration, covering t
 
 Detection modes are saved in the token as an array of objects. Normally, active effects have trouble with arrays so ATE has a special syntax for detection modes.
 
-| Attribute Key                       | Effect Value    | Description |
-| ----------------------------------- | --------------- | ----------- |
-| `ATL.detectionModes.[mode].range`   | `[0, Infinity]` | Range       |
-| `ATL.detectionModes.[mode].enabled` | `[boolean]`     | Enabled     |
+| Attribute Key                        | Effect Value    | Description |
+| ------------------------------------ | --------------- | ----------- |
+| `ATL.detectionModes.[mode].range`*   | `[0, Infinity]` | Range       |
+| `ATL.detectionModes.[mode].enabled`* | `[boolean]`     | Enabled     |
 
 > <details>
 > <summary>Detection Modes</summary>
@@ -169,7 +169,7 @@ Detection modes are saved in the token as an array of objects. Normally, active 
 
 | Attribute Key                   | Effect Value | Description          |
 | ------------------------------- | ------------ | -------------------- |
-| `ATL.light.animation.type`      | `[string]`   | Light Animation Type |
+| `ATL.light.animation.type`      | `[string]`*  | Light Animation Type |
 | `ATL.light.animation.speed`     | `[0, 10]`    | Animation Speed      |
 | `ATL.light.animation.reverse`   | `[boolean]`  | Reverse Direction    |
 | `ATL.light.animation.intensity` | `[1, 10]`    | Animation Intensity  |
@@ -208,7 +208,7 @@ Detection modes are saved in the token as an array of objects. Normally, active 
 ### Advanced Options
 | Attribute Key           | Effect Value | Description          |
 | ----------------------- | ------------ | -------------------- |
-| `ATL.light.coloration`  | `[number]`   | Coloration Technique |
+| `ATL.light.coloration`  | `[number]`*  | Coloration Technique |
 | `ATL.light.luminosity`  | `[0, 1]`     | Luminosity           |
 | `ATL.light.attenuation` | `[0, 1]`     | Attenuation          |
 | `ATL.light.saturation`  | `[-1, 1]`    | Saturation           |
@@ -243,7 +243,7 @@ Some modules add token settings that you can change with ATE.
 
 [Vision 5e](https://foundryvtt.com/packages/vision-5e) as of version 2.3.2
 
-The Detection Modes this module adds are documented in its [readme](https://github.com/dev7355608/vision-5e/blob/main/README.md#active-effects), specifically the ones that start with `ATL.detectionModes`.
+The Detection Modes this module adds are documented in its [README](https://github.com/dev7355608/vision-5e/blob/main/README.md#active-effects), specifically the ones that start with `ATL.detectionModes`.
 
 It also changes the Vision Modes you can use with `ATL.sight.visionMode`, but you shouldn't use that key with this module since the module links changes to the Senses on the character sheet with the token settings.
 
@@ -257,7 +257,7 @@ It also changes the Vision Modes you can use with `ATL.sight.visionMode`, but yo
 | `ATL.flags.token-aura-ring.[name].colour`     | `[color]`       | Colour              |
 | `ATL.flags.token-aura-ring.[name].opacity`    | `[0, 1]`        | Opacity             |
 | `ATL.flags.token-aura-ring.[name].weight`     | `[1, 16]`       | Weight (px)         |
-| `ATL.flags.token-aura-ring.[name].visibility` | `[string]`      | Visibility          |
+| `ATL.flags.token-aura-ring.[name].visibility` | `[string]`*     | Visibility          |
 | `ATL.flags.token-aura-ring.[name].direction`  | `[-180, 180]`   | Direction (degrees) |
 | `ATL.flags.token-aura-ring.[name].angle`      | `[0, 360]`      | Angle (degrees)     |
 
@@ -283,7 +283,7 @@ The `[name]` in the Attribute Key is a name you give for the aura and should be 
 
 | Attribute Key                            | Effect Value | Description           |
 | ---------------------------------------- | ------------ | --------------------- |
-| `ATL.flags.token-auras.aura1.permission` | `[string]`   | Show To               |
+| `ATL.flags.token-auras.aura1.permission` | `[string]`*  | Show To               |
 | `ATL.flags.token-auras.aura1.colour`     | `[color]`    | Colour                |
 | `ATL.flags.token-auras.aura1.opacity`    | `[0, 1]`     | Opacity               |
 | `ATL.flags.token-auras.aura1.distance`   | `[number]`   | Distance (grid units) |
