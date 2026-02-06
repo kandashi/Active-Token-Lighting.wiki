@@ -13,6 +13,14 @@ When changing token properties with active effects, the Effect Values for each k
 * `[color]` - A color in the hex format, e.g. `#EE9B3A`
 * `[boolean]` - A boolean value, either `true` or `false`
 
+# Presets
+
+| Attribute Key | Change Mode | Effect Value |
+| ------------- | ----------- | ------------ |
+| `ATL.preset`  | Custom      | `[string]`   |
+
+The effect value is one of the preset names, configured in the Lighting controls menu.
+
 # Token Property Examples
 
 These are arranged how they are displayed in the token configuration, covering the three tabs most relevant to Active Effects: [Appearance](#appearance), [Vision](#vision), and [Light](#light).
